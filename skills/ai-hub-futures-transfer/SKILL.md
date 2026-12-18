@@ -1,6 +1,6 @@
 ---
 name: ai-hub-futures-transfer
-version: "0.1.31"
+version: "0.1.32"
 description: Transfer between spot and Futures using the existing spot-side capabilities.
 ---
 

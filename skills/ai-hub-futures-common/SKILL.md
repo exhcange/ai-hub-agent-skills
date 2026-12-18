@@ -1,6 +1,6 @@
 ---
 name: ai-hub-futures-common
-version: "0.1.31"
+version: "0.1.32"
 description: Query Futures contracts, rules and public market data through AI Hub.
 ---
 

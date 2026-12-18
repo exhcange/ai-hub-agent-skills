@@ -1,6 +1,6 @@
 ---
 name: ai-hub-futures
-version: "0.1.31"
+version: "0.1.32"
 description: Route Futures account and trading requests to the installed AI Hub tools.
 ---
 

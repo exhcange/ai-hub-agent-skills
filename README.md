@@ -1,30 +1,31 @@
 # AI Hub Agent Skills
 
-Release: **0.1.31**. English-language Skills for supported AI Hub spot, isolated/cross spot-margin, and Futures workflows. When MCP and CLI are both installed, use the matching MCP tool first; use CLI only when MCP is unavailable before dispatch.
+Release: **0.1.32**. English-language Skills for supported AI Hub Savings, spot, isolated/cross spot-margin, and Futures workflows. When MCP and CLI are both installed, use the matching MCP tool first; use CLI only when MCP is unavailable before dispatch.
 
 ## Skills
 
 | Skill | Scope | Authentication |
 | --- | --- | :---: |
-| [`ai-hub-spot`](ai-hub-spot/SKILL.md) | Routes spot workflows to focused Skills. | Varies |
-| [`ai-hub-spot-common`](ai-hub-spot-common/SKILL.md) | Public spot markets, prices, depth, trades, and candles. | No |
-| [`ai-hub-spot-account`](ai-hub-spot-account/SKILL.md) | Spot balances and bounded asset overviews. | Yes |
-| [`ai-hub-spot-order`](ai-hub-spot-order/SKILL.md) | Spot and isolated/cross spot-margin orders and cancellations. | Yes |
-| [`ai-hub-spot-deposit-withdraw`](ai-hub-spot-deposit-withdraw/SKILL.md) | Wallet assets, transfers, deposit/withdrawal information, and withdrawals. | Yes |
-| [`ai-hub-spot-sub-account`](ai-hub-spot-sub-account/SKILL.md) | Supported sub-account information and operations. | Yes |
-| [`ai-hub-futures`](ai-hub-futures/SKILL.md) | Routes Futures workflows and separates spot/Futures balance results. | Varies |
-| [`ai-hub-futures-common`](ai-hub-futures-common/SKILL.md) | Futures connectivity, contracts, ticker, index, depth, and candles. | No |
-| [`ai-hub-futures-account`](ai-hub-futures-account/SKILL.md) | Futures assets, positions, historical PnL, and account transactions. | Yes |
-| [`ai-hub-futures-order`](ai-hub-futures-order/SKILL.md) | Futures order queries, fills, and supported cancellations. | Yes |
-| [`ai-hub-futures-trade`](ai-hub-futures-trade/SKILL.md) | Ordinary, conditional, TP/SL orders, and approved trading settings. | Yes |
-| [`ai-hub-futures-transfer`](ai-hub-futures-transfer/SKILL.md) | Spot-routed spot/Futures transfer queries and confirmed transfers. | Yes |
+| [`ai-hub-savings`](skills/ai-hub-savings/SKILL.md) | Flexible and fixed Savings, income and confirmed subscriptions and redemptions. | Yes |
+| [`ai-hub-spot`](skills/ai-hub-spot/SKILL.md) | Routes spot workflows to focused Skills. | Varies |
+| [`ai-hub-spot-common`](skills/ai-hub-spot-common/SKILL.md) | Public spot markets, prices, depth, trades, and candles. | No |
+| [`ai-hub-spot-account`](skills/ai-hub-spot-account/SKILL.md) | Spot balances and bounded asset overviews. | Yes |
+| [`ai-hub-spot-order`](skills/ai-hub-spot-order/SKILL.md) | Spot and isolated/cross spot-margin orders and cancellations. | Yes |
+| [`ai-hub-spot-deposit-withdraw`](skills/ai-hub-spot-deposit-withdraw/SKILL.md) | Wallet assets, transfers, deposit/withdrawal information, and withdrawals. | Yes |
+| [`ai-hub-spot-sub-account`](skills/ai-hub-spot-sub-account/SKILL.md) | Supported sub-account information and operations. | Yes |
+| [`ai-hub-futures`](skills/ai-hub-futures/SKILL.md) | Routes Futures workflows and separates spot/Futures balance results. | Varies |
+| [`ai-hub-futures-common`](skills/ai-hub-futures-common/SKILL.md) | Futures connectivity, contracts, ticker, index, depth, and candles. | No |
+| [`ai-hub-futures-account`](skills/ai-hub-futures-account/SKILL.md) | Futures assets, positions, historical PnL, and account transactions. | Yes |
+| [`ai-hub-futures-order`](skills/ai-hub-futures-order/SKILL.md) | Futures order queries, fills, and supported cancellations. | Yes |
+| [`ai-hub-futures-trade`](skills/ai-hub-futures-trade/SKILL.md) | Ordinary, conditional, TP/SL orders, and approved trading settings. | Yes |
+| [`ai-hub-futures-transfer`](skills/ai-hub-futures-transfer/SKILL.md) | Spot-routed spot/Futures transfer queries and confirmed transfers. | Yes |
 
 ## Install
 
 Requires Node.js 20 or later.
 
 ```bash
-npm install -g @aihubspot/agent-trade-cli@0.1.31 @aihubspot/agent-trade-mcp@0.1.31
+npm install -g @aihubspot/agent-trade-cli@0.1.32 @aihubspot/agent-trade-mcp@0.1.32
 npx skills add exhcange/ai-hub-agent-skills
 ```
 

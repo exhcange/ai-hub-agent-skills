@@ -1,6 +1,6 @@
 ---
 name: ai-hub-futures-account
-version: "0.1.31"
+version: "0.1.32"
 description: Query Futures assets, positions, historical PnL and account transactions.
 ---
 

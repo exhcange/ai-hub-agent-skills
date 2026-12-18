@@ -1,11 +1,12 @@
 # AI Hub Agent Skills
 
-Release: **0.1.31**. English-language Skills for supported AI Hub spot, isolated/cross spot-margin, and Futures workflows. When MCP and CLI are both installed, use the matching MCP tool first; use CLI only when MCP is unavailable before dispatch.
+Release: **0.1.32**. English-language Skills for supported AI Hub Savings, spot, isolated/cross spot-margin, and Futures workflows. When MCP and CLI are both installed, use the matching MCP tool first; use CLI only when MCP is unavailable before dispatch.
 
 ## Skills
 
 | Skill | Scope | Authentication |
 | --- | --- | :---: |
+| [`ai-hub-savings`](ai-hub-savings/SKILL.md) | Flexible and fixed Savings, income and confirmed subscriptions and redemptions. | Yes |
 | [`ai-hub-spot`](ai-hub-spot/SKILL.md) | Routes spot workflows to focused Skills. | Varies |
 | [`ai-hub-spot-common`](ai-hub-spot-common/SKILL.md) | Public spot markets, prices, depth, trades, and candles. | No |
 | [`ai-hub-spot-account`](ai-hub-spot-account/SKILL.md) | Spot balances and bounded asset overviews. | Yes |
@@ -24,7 +25,7 @@ Release: **0.1.31**. English-language Skills for supported AI Hub spot, isolated
 Requires Node.js 20 or later.
 
 ```bash
-npm install -g @aihubspot/agent-trade-cli@0.1.31 @aihubspot/agent-trade-mcp@0.1.31
+npm install -g @aihubspot/agent-trade-cli@0.1.32 @aihubspot/agent-trade-mcp@0.1.32
 npx skills add exhcange/ai-hub-agent-skills
 ```
 

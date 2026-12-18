@@ -1,6 +1,6 @@
 ---
 name: ai-hub-futures-order
-version: "0.1.31"
+version: "0.1.32"
 description: Query Futures orders and fills, or prepare ordinary and trigger cancellations.
 ---
 
